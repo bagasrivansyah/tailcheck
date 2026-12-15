@@ -1,0 +1,13 @@
+TAILCHECK SCOUT — Solana long tail · 2026-12-14 16:15:45 UTC
+SYM             MCAP    VOL24H      24H  RISK  FLAGS
+TRUMP       $252.56M  $165.39M    +5.9%     6  More than 95% below all-time high
+PENGU       $200.79M  $108.44M    -1.2%     6  More than 95% below all-time high
+STRK        $303.64M   $92.23M    +1.3%     6  More than 95% below all-time high
+WLFI        $180.46M   $40.87M    +4.5%     6  More than 95% below all-time high
+INJ         $481.16M   $33.76M    -0.3%     0  
+CAKE        $443.61M   $26.34M    -0.2%     6  More than 95% below all-time high
+EURCV       $183.64M   $25.38M    -0.3%     0  
+XUSD         $37.18M   $22.86M    -0.0%     0  
+WIF         $111.33M   $18.72M    -1.0%     6  More than 95% below all-time high
+HYPE         $53.43M   $17.40M    +2.1%     8  No CoinGecko market-cap rank
+Market data by CoinGecko. Research only, not financial advice.

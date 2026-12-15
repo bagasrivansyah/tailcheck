@@ -1,0 +1,33 @@
+TAILCHECK MEMO — Bonk (BONK)
+Generated 2026-12-14 16:13:58 UTC · CoinGecko keyless public API
+CoinGecko: https://www.coingecko.com/en/coins/bonk
+Solana mint: DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263
+Solscan: https://solscan.io/token/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263
+
+Price $1.87e-06 · Market cap $164.52M (rank 158) · 24h volume $12.95M
+Change 1h -0.6% · 24h -1.0% · 7d -3.1% · 30d -24.6%
+ATH $5.825e-05 (-96.8% from ATH)
+
+Onchain supply 87994253395955.2 (decimals 5) · slot 481472060
+Mint authority: renounced · Freeze authority: renounced
+
+RISK SCORE 6/100 — LOWER RISK for a long-tail token — still not financial advice
+
+🟢 Healthy turnover vs market cap [vol/mcap = 7.9%] (+0)
+🟢 Market cap above $10M [$164.52M] (+0)
+🟠 More than 95% below all-time high [-96.8%] (+6)
+🟢 Mint authority renounced [none] (+0)
+🟢 Freeze authority renounced [none] (+0)
+⚠️ Source unavailable: Solana RPC: getTokenLargestAccounts: HTTP Error 429: Too Many Requests
+
+Sources (every number above comes from these calls):
+  CoinGecko GET /search
+  CoinGecko GET /coins/bonk
+  CoinGecko GET /coins/markets
+  Solana RPC getTokenSupply
+  Solana RPC getTokenLargestAccounts
+  Solana RPC getAccountInfo
+  Solana RPC getSignaturesForAddress
+  Solana RPC getSlot
+Market data by CoinGecko (https://www.coingecko.com). Onchain data from Solana mainnet RPC.
+Research only. Not financial advice. TailCheck never trades.
